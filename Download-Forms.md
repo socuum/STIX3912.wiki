@@ -1,0 +1,17 @@
+## SCHOOL OF COMPUTING
+1. [CD Cover](http://ppacas.uum.edu.my/images/PDFBARU/cd_cover.pdf)
+1. [Proposal Template](http://ppacas.uum.edu.my/images/PDFBARU/proposal_template.pdf)
+1. [Report Template](http://ppacas.uum.edu.my/images/PDFBARU/report_template.pdf)
+1. [Organization Evaluation Form (PRAK01)](http://ppacas.uum.edu.my/images/PDF/PRAK01_updatedMarch2014.pdf)
+1. [Lecturer Evaluation Form (PRAK02)](http://ppacas.uum.edu.my/images/PDFBARU/PRAK02_updatedMarch2014.pdf)
+
+## PPA UUM CAS
+1. [Attendance Form (A171)](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/FOAM_PRACTICUM_ATTENDANCE_FEBRUARI.xlsx)
+1. [I-Form (Declaration By Student Trainee)](http://ppacas.uum.edu.my/images/PDFBARU/i_form-bi.pdf)
+1. [Report Duty Form](http://ppacas.uum.edu.my/images/PDFBARU/ReportDutyForm.pdf)
+1. [Practicum Log Book ](http://ppacas.uum.edu.my/images/PDFBARU/Practicum_Log_Book_edit-sementara.pdf)
+1. [Letter for Incomplete Status (Contoh Surat TL) ](http://ppacas.uum.edu.my/images/PDFBARU/Cth-surat-TL.pdf)
+
+## CENTRE FOR UNIVERSITY–INDUSTRY COLLABORATION (CUIC)
+1. [Organization Nomination Form](http://cuic.uum.edu.my/images/organization_nomination_form_2.pdf) `(Student)`
+1. [Practicum Request Form](http://cuic.uum.edu.my/images/Industrial_Request_Form.pdf) `(Organization)`

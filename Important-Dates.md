@@ -1,0 +1,32 @@
+## PRACTICUM A171 - [`Download`](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/IMPORTANT_DATES_OF_PRACTICUM_A171.docx)
+
+|                                   | Date       | 
+|:----------------------------------|:----------:|
+| Start of Practicum                | 21/02/2018 | 
+| Submission Report Duty Form before| 08/03/2017 | 
+| End of Practicum                  | 20/08/2018 | 
+| Final Report Submission (2 Weeks) | 04/09/2018 | 
+| Final Grade Submission (2 Weeks)  | 19/09/2018 | 
+
+### Incomplete Grade (A171) 
+|                                             | Date                    | 
+|:--------------------------------------------|:-----------------------:|
+| Final Report Submission (Incomplete grade I) | 05/09/2018 - 04/10/2018 | 
+| Final Report Submission (Incomplete grade II)| 05/10/2018 - 04/11/2018 | 
+
+---
+## PRACTICUM A162 - [`Download`](http://ppacas.uum.edu.my/images/PDF/IMPORTANTDATESOFPRACTICUMA162.pdf)
+
+|                                   | Date       | 
+|:----------------------------------|:----------:|
+| Start of Practicum                | 11/09/2017 | 
+| Submission Report Duty Form before| 24/09/2017 | 
+| End of Practicum                  | 10/03/2018 | 
+| Final Report Submission (2 Weeks) | 25/03/2018 | 
+| Final Grade Submission (2 Weeks)  | 08/04/2018 | 
+
+### Incomplete Grade (A162) 
+|                                             | Date                    | 
+|:--------------------------------------------|:-----------------------:|
+| Final Report Submission (Incomplete grade I) | 26/03/2018 - 23/04/2018 | 
+| Final Report Submission (Incomplete grade II)| 24/04/2018 - 23/05/2018 | 
