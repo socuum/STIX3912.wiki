@@ -1,9 +1,9 @@
-## Company Supervisor’s Evaluation - 40% [`Download Form`](http://ppacas.uum.edu.my/images/PDF/PRAK01_updatedMarch2014.pdf)
+## Company Supervisor’s Evaluation - 40% [`Download PRAK01`](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK01-Organization.pdf)
 * Presentation
 * Project
 * Individual assessment
 
-## UUM Lecturer’s Evaluation - 60% [`Download Form`](http://ppacas.uum.edu.my/images/PDFBARU/PRAK02_updatedMarch2014.pdf)
+## UUM Lecturer’s Evaluation - 60% [`Download PRAK02`](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK02-UUM.pdf)
 * Proposal
 * Presentation – will be evaluated by visiting lecturer
 * Report (Draft and Final)
