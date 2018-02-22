@@ -1,9 +1,12 @@
 ## SCHOOL OF COMPUTING
+1. [Syllabus](https://github.com/socuum/STIX3912/blob/master/Syllabus/STIX3912%20Syllabus-StudentVersion.pdf)
+1. [Practicum Guidelines](https://github.com/socuum/STIX3912/blob/master/Guidelines/PracticumGuidelines2017.pdf)
 1. [CD Cover](http://ppacas.uum.edu.my/images/PDFBARU/cd_cover.pdf)
 1. [Proposal Template](http://ppacas.uum.edu.my/images/PDFBARU/proposal_template.pdf)
 1. [Report Template](http://ppacas.uum.edu.my/images/PDFBARU/report_template.pdf)
-1. [Organization Evaluation Form (PRAK01)](http://ppacas.uum.edu.my/images/PDF/PRAK01_updatedMarch2014.pdf)
-1. [Lecturer Evaluation Form (PRAK02)](http://ppacas.uum.edu.my/images/PDFBARU/PRAK02_updatedMarch2014.pdf)
+1. [Organization Evaluation Form (PRAK01)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK01-Organization.pdf)
+1. [Lecturer Evaluation Form (PRAK02)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK02-UUM.pdf)
+1. [Practicum Checklist (PRAK03)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK03%20Practicum%20StudentChecklist.pdf)
 
 ## PPA UUM CAS
 1. [Attendance Form (A171)](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/FOAM_PRACTICUM_ATTENDANCE_FEBRUARI.xlsx)
