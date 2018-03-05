@@ -10,6 +10,7 @@
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 
 ## PPA UUM CAS
+1. [Practicum Guide Book 2018](https://github.com/socuum/STIX3912/blob/master/Guidelines/BukuPanduanPraktikum2018.pdf) (`In Bahasa Malaysia`)
 1. [Attendance Form (A171)](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/FOAM_PRACTICUM_ATTENDANCE_FEBRUARI.xlsx)
 1. [I-Form (Declaration By Student Trainee)](http://ppacas.uum.edu.my/images/PDFBARU/i_form-bi.pdf)
 1. [Report Duty Form](http://ppacas.uum.edu.my/images/PDFBARU/ReportDutyForm.pdf)
