@@ -23,6 +23,7 @@
 | Submission Report Duty Form before| 24/09/2017 | 
 | End of Practicum                  | 10/03/2018 | 
 | Final Report Submission (2 Weeks) | 25/03/2018 | 
+| Grade Moderation                  | 05/04/2018 |
 | Final Grade Submission (2 Weeks)  | 08/04/2018 | 
 
 ### Incomplete Grade (A162) 
