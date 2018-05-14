@@ -1,3 +1,21 @@
+## PRACTICUM A172
+
+|                                   | Date       | 
+|:----------------------------------|:----------:|
+| Start of Practicum                | 24/09/2018 | 
+| Submission Report Duty Form before| 08/10/2018 | 
+| End of Practicum                  | 23/03/2019 | 
+| Final Report Submission (2 Weeks) | 07/04/2019 | 
+| Final Grade Submission (2 Weeks)  | 21/04/2019 | 
+
+### Incomplete Grade (A172) 
+|                                             | Date                    | 
+|:--------------------------------------------|:-----------------------:|
+| Final Report Submission (Incomplete grade I) | 08/04/2019 - 09/05/2019 | 
+| Final Report Submission (Incomplete grade II)| 10/05/2019 - 08/06/2019 | 
+
+---
+
 ## PRACTICUM A171 - [`Download`](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/IMPORTANT_DATES_OF_PRACTICUM_A171.docx)
 
 |                                   | Date       | 
