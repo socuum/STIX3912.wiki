@@ -1,12 +1,12 @@
 ## Practicum Briefing  
 
-### Briefing I - 14<sup>th</sup> November 2017
+### Briefing I
 
 * Agenda:
   - Processes
   - Supervision
 
-### Briefing II - 19<sup>th</sup> December 2017
+### Briefing II
 
 * Agenda:
   - Assessment
