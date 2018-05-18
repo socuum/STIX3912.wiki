@@ -15,6 +15,8 @@ List of Supervisors:
 ---
 Practicum Briefing
 * [Agenda](https://github.com/socuum/STIX3912/wiki/Practicum-Briefing)
-* [Attendance-A172](https://github.com/socuum/STIX3912/blob/master/A172/A172-AttendanceBriefing.pdf)
+* [Attendance 1 & 2 (A172)](https://github.com/socuum/STIX3912/blob/master/A172/A172-AttendanceBriefing.pdf)
+* [Attendance 1 (A171)](https://github.com/socuum/STIX3912/blob/master/A171/A171-AttendanceBriefing1.pdf)
+* [Attendance 2 (A171)](https://github.com/socuum/STIX3912/blob/master/A171/A171-AttendanceBriefing2.pdf)
 ---
 * [Contact Us](https://github.com/socuum/STIX3912/wiki/Contact-Us)
