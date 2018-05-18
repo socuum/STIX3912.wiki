@@ -2,6 +2,8 @@
 
 |                                   | Date       | 
 |:----------------------------------|:----------:|
+| Briefing 1                        | 24/04/2018 | 
+| Briefing 2                        | 15/05/2018 | 
 | Start of Practicum                | 24/09/2018 | 
 | Submission Report Duty Form before| 08/10/2018 | 
 | End of Practicum                  | 23/03/2019 | 
@@ -20,6 +22,8 @@
 
 |                                   | Date       | 
 |:----------------------------------|:----------:|
+| Briefing 1                        | 14/11/2017 | 
+| Briefing 2                        | 19/12/2017 | 
 | Start of Practicum                | 21/02/2018 | 
 | Submission Report Duty Form before| 08/03/2017 | 
 | End of Practicum                  | 20/08/2018 | 
