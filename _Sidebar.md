@@ -12,4 +12,4 @@ List of Supervisors:
 * [Supervisors-A172](https://github.com/socuum/STIX3912/wiki/List-of-Supervisors-(A172))  
 * [Supervisors-A171](https://github.com/socuum/STIX3912/wiki/List-of-Supervisors-(A171))
 ---
-[Contact Us](https://github.com/socuum/STIX3912/wiki/Contact-Us)
+* [Contact Us](https://github.com/socuum/STIX3912/wiki/Contact-Us)
