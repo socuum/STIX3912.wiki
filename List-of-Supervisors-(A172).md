@@ -1,0 +1,140 @@
+## A172 PRACTICUM
+
+#### From `24/09/2018` To `23/03/2019`
+
+|No.|Matric No.|Name|Supervisor|
+|--:|:--------:|:---|:----------|
+|1.|222846|NABILA CHADYA|Dr. Zahurin Bt Mat Aji @ Alon (818)|
+|2.|231266|ZHOU WEITAO|Dr. Rohaida Binti Romli (1958)|
+|3.|231919|AHMAD NAIM BIN MAT SALEH|Dr. Nafishah Bt Othman (602)|
+|4.|236201|NARZULLAEV SARDOR|Nurnasran B Puteh (603)|
+|5.|237506|MEENANBEEGA A/P MAGADEVAN|Nurnasran B Puteh (603)|
+|6.|237596|NUR IZYAN ATIRAH BINTI ABD RAZAK|Rosmadi B Bakar (694)|
+|7.|237649|LOW JUN HOE|Rosmadi B Bakar (694)|
+|8.|237720|NUR MAHIRAH BINTI MOHD RASIB|Rafidah Bt Abd Razak (844)|
+|9.|237743|LEE JIA MIN|Rafidah Bt Abd Razak (844)|
+|10.|237747|NOOR HAMIDAH BINTI ALAM SHAH|Mohd Tarmizi B Musa (1043)|
+|11.|237767|WAN ZULKARNAIN BIN WAN HASBULLAH|Mohd Tarmizi B Musa (1043)|
+|12.|237768|LEE CHENG HOOI|Nur Azzah Bt Abu Bakar (1091)|
+|13.|237798|MONG KAI YEN|Nur Azzah Bt Abu Bakar (1091)|
+|14.|237802|MOHAMMAD IKQMAR EIZLLY BIN MARZUKI|Noor Izzah Bte Yahya (1186)|
+|15.|237841|UVAGHESVARY A/P MOHAN|Noor Izzah Bte Yahya (1186)|
+|16.|237858|ABDUL RAHUMAN|Zhamri bin Che Ani (1621)|
+|17.|237896|MOHAMAD ZAEMIE AZAMRY BIN MOHAMED ZAIN|Aniza binti Mohamed Din (1459)|
+|18.|238082|NURAIN FITRI BINTI ZALIL|Dr. Juhaida Binti Abu Bakar (4320)|
+|19.|238131|NUR ANISAH ANITH BINTI AHMAD|Aniza binti Mohamed Din (1459)|
+|20.|238147|NUR WAJIHAH BINTI AHMAD BADRI|Mohamed Ali b. Saip (1489)|
+|21.|238225|MOHAMAD FAZUAN BIN MOHD WAFAT|Mohamed Ali b. Saip (1489)|
+|22.|238256|KHALILAH BINTI AHMAD FAHMI|Dr. Hazaruddin bin Harun (1574)|
+|23.|238378|ZATI BAHJAH BINTI ZOLKEPLEY|Dr. Hazaruddin bin Harun (1574)|
+|24.|238417|NUR AMIRAH SYAFIQAH BINTI ABDUL RONI|Dr. Amran bin Ahmad (1667)|
+|25.|238437|KANIMOZHI A/P KAMALA NATHAN|Dr. Amran bin Ahmad (1667)|
+|26.|238580|SAHYRO SAFUAN IZZAL BIN SAHAK|Adi Affandi bin Ahmad (1731)|
+|27.|238726|SITI AISYAH BINTI SENAWI|Adi Affandi bin Ahmad (1731)|
+|28.|238732|NOR SYUHADA BINTI IDRIS|Rohaya binti Dahari @ Damiri (1751)|
+|29.|238814|NURFATIN FARHANA BINTI MUHAMAD FAUZI|Rohaya binti Dahari @ Damiri (1751)|
+|30.|239064|MARLINAH BINTI MD. NASIR @ OSMAN|Dr. Juliana binti Wahid (1819)|
+|31.|239245|MUHAMMAD BADRUL AMIN BIN ABDUL RAZAK|Dr. Juliana binti Wahid (1819)|
+|32.|239281|TAMILARASI A/P JAYA SANGAR|Noraziah binti Che Pa (1843)|
+|33.|239294|NURSYAZALIYANA BINTI JAMIL|Noraziah binti Che Pa (1843)|
+|34.|239307|VANEEDA JASMINE BINTI MOHD HANAFIAH|Nor Iadah Bt Yusop (522)|
+|35.|239336|MARIAH SYAFIQAH BINTI MISLAH|Nor Iadah Bt Yusop (522)|
+|36.|239352|NORAZUANI BINTI SALIMON|Wan Hussain bin Wan Ishak (1855)|
+|37.|239407|THILAGAN A/L MURUTHI|Wan Hussain bin Wan Ishak (1855)|
+|38.|239430|NUR FATINAH BINTI MOHD SAFARDI|Mohd. Rushdi bin Idrus (1921)|
+|39.|239449|MOHAD KHAIRUL BIN BENJAMIN|Mohd. Rushdi bin Idrus (1921)|
+|40.|239510|SAZALI BIN ISNIN|Cik Fazilah binti Hibadullah (1925)|
+|41.|239515|ONG NING|Cik Fazilah binti Hibadullah (1925)|
+|42.|239527|LEONG SHYE LI|Dr. Norliza Binti Katuk (1960)|
+|43.|239573|NUR HIDAYAH BINTI ABDUL WAHAB|Norida Bt Muhd Darus (854)|
+|44.|239627|MULIANAH|Ahmad Hanis Bin Mohd Shabli (2012)|
+|45.|239672|SITI NOR IZZATI BINTI AZAHARI|Dr. Juhaida Binti Abu Bakar (4320)|
+|46.|239782|FARAH HANANI BINTI FADZILUL KHAIR|Ahmad Hanis Bin Mohd Shabli (2012)|
+|47.|239784|LEU TZE HSIEN|Suwannit Chareen Chit a/l Sop Chit (2560)|
+|48.|239785|LUM QIAN YING|Suwannit Chareen Chit a/l Sop Chit (2560)|
+|49.|239806|NUR SYAHIRAH BINTI ZAILUDIN|Dr. Nur Hani Binti Zulkifli Abai (2612)|
+|50.|239915|SAMINI A/P SEGAR|Musyrifah binti Mahmod (2530)|
+|51.|239920|KOK CHIN ONN|Dr. Nur Hani Binti Zulkifli Abai (2612)|
+|52.|239943|AINA NUR FAEQAH BINTI JAMIL|Nor Farzana Binti Abd Ghani (2861)|
+|53.|239950|NURUL AMALINA BINTI SHAFIN|Nor Farzana Binti Abd Ghani (2861)|
+|54.|239955|MOHD SAUFI SYAFIQ BIN ABD MANAP|Dr. Syahida Binti Hassan (2875)|
+|55.|239968|TAN CHA YEE|Dr. Syahida Binti Hassan (2875)|
+|56.|239984|RANJETHA A/P VILLALAGAN|Musyrifah binti Mahmod (2530)|
+|57.|239987|NORIL HIDAYAH BINTI MOHD ZAIDI|Dr. Mohd. Nizam Bin Omar (2942)|
+|58.|240008|LEE JIA WEI|Dr. Mohd. Nizam Bin Omar (2942)|
+|59.|240050|RUBEN MUHAJIR A/L KALAIYARASAN|Dr. Sharhida Zawani Binti Saad (3185)|
+|60.|240102|CHERYN LEE SHUEH YIN|Dr. Sharhida Zawani Binti Saad (3185)|
+|61.|240211|TOH WEI SHENG|Mohd Samsu bin Sajat (3299)|
+|62.|240217|LIM SHIAU SEE|Mohd Samsu bin Sajat (3299)|
+|63.|240222|GAN ZHI QIANG|Dr. Shafinah Farvin binti Packeer Mohamed (3432)|
+|64.|240262|YAP JIA YIN|Dr. Shafinah Farvin binti Packeer Mohamed (3432)|
+|65.|240359|GOAY KAI LING|Dr. Nor Hazlyna binti Harun (5161)|
+|66.|240377|SITI NAJIHAH BINTI ARIFIN|Dr. Nor Hazlyna binti Harun (5161)|
+|67.|240403|TEE LI HONG|Sharmila binti Mat Yusof (5441)|
+|68.|240425|NUR DAYANA BINTI M. ROZI|Sharmila binti Mat Yusof (5441)|
+|69.|240448|LIM SIANG YEE|Norida Bt Muhd Darus (854)|
+|70.|240450|NURUL BASITAH BINTI TALIB|Zhamri bin Che Ani (1621)|
+|71.|240510|MUNIR AZEMUDEEN BIN AHMAD|Dr. Noradila binti Nordin (5605)|
+|72.|240511|YAGESVARI A/P MURAGA|Dr. Noradila binti Nordin (5605)|
+|73.|240522|ROHAINORA BINTI AHMAD FAIZ|Dr. Yousef Ali Fazea Alnadesh (5607)|
+|74.|240528|PHANG HOOI FENG|Dr. Yousef Ali Fazea Alnadesh (5607)|
+|75.|240538|KOMATHI A/P ALEXANDER|Norida Bt Muhd Darus (854)|
+|76.|240541|NUR ZULAIHAN BINTI MOHAMMAD ZU|Azizi bin Abas (1442)|
+|77.|240564|JENNIFER LING CHING CHING|Azizi bin Abas (1442)|
+|78.|240788|TEE MEI YIT|Azmi bin Md Saman (1326)|
+|79.|240803|MOHAMAD ADAM BIN RUSTAM|Azmi bin Md Saman (1326)|
+|80.|240842|NUR DIYANA BINTI ZAIDI|Zhamri bin Che Ani (1621)|
+|81.|240845|ONG JING WEN|Khuzairi bin Mohd Zaini (3308)|
+|82.|240861|CATHRINE A/P ROMAS|Khuzairi bin Mohd Zaini (3308)|
+|83.|240906|SINDHU A/P SELVAKUMARAN|Ali Yusny bin Daud (1779)|
+|84.|240912|NUR FARHANA BT FARISHAMUDIN|Ali Yusny bin Daud (1779)|
+|85.|241095|NOR SYAFAWATI BINTI BAHARIN|Fazli Bin Azzali (2027)|
+|86.|241561|MUHAMMAD MUSLIHIN BIN AHMAD ZAHIRUL ARIF|Fazli Bin Azzali (2027)|
+|87.|241622|NUR FAISYA ARNISA BINTI SUNNY SEOWFUDDIN|Dr. Mohd Adan Bin Omar (2031)|
+|88.|241625|NUR ATIERAH BINTI MOHAMAD ZULHAINI|Dr. Mohd Adan Bin Omar (2031)|
+|89.|243016|ROS SYAHIRA BINTI MUIN|Abdul Razak bin Rahmat (1477)|
+|90.|243103|NOOR SUHADA BINTI SAMADI|Abdul Razak bin Rahmat (1477)|
+|91.|243119|NUR AIMI BINTI ABD LATIFF|Abdul Razak bin Rahmat (1477)|
+
+---
+[Attendance for Practicum Briefing (A172)](https://github.com/socuum/STIX3912/blob/master/A172/A172-AttendanceBriefing.pdf)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
