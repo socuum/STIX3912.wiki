@@ -18,7 +18,7 @@
 
 ---
 
-## PRACTICUM A171 - [`Download`](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/IMPORTANT_DATES_OF_PRACTICUM_A171.docx)
+## PRACTICUM A171
 
 |                                   | Date       | 
 |:----------------------------------|:----------:|
@@ -37,7 +37,7 @@
 | Final Report Submission (Incomplete grade II)| 05/10/2018 - 04/11/2018 | 
 
 ---
-## PRACTICUM A162 - [`Download`](http://ppacas.uum.edu.my/images/PDF/IMPORTANTDATESOFPRACTICUMA162.pdf)
+## PRACTICUM A162
 
 |                                   | Date       | 
 |:----------------------------------|:----------:|
