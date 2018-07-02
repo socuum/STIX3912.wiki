@@ -6,14 +6,19 @@
 1. [Practicum Checklist (PRAK03)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK03-StudentChecklist.pdf)
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 
+---
 ## PPA UUM CAS
 1. [Practicum Guide Book 2018](https://github.com/socuum/STIX3912/blob/master/Guidelines/BukuPanduanPraktikum2018.pdf) (`In Bahasa Malaysia`)
-1. [Attendance Form (A171)](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/FOAM_PRACTICUM_ATTENDANCE_FEBRUARI.xlsx)
 1. [I-Form (Declaration By Student Trainee)](http://ppacas.uum.edu.my/images/PDFBARU/i_form-bi.pdf)
 1. [Report Duty Form](http://ppacas.uum.edu.my/images/PDFBARU/ReportDutyForm.pdf)
 1. [Practicum Log Book ](http://ppacas.uum.edu.my/images/PDFBARU/Practicum_Log_Book_edit-sementara.pdf)
 1. [Letter for Incomplete Status (Contoh Surat TL) ](http://ppacas.uum.edu.my/images/PDFBARU/Cth-surat-TL.pdf)
 
+#### ATTENDANCE FORM
+1. [Attendance Form (A172)](http://ppacas.uum.edu.my/images/FOAM_PRACTICUM_ATTENDANCE_A172_SESSION_SEPTEMBER_2018.xlsx)
+1. [Attendance Form (A171)](http://ppacas.uum.edu.my/images/PDFBARU/DOWNLOAD_PRAKTIKUM/FOAM_PRACTICUM_ATTENDANCE_FEBRUARI.xlsx)
+
+---
 ## CENTRE FOR UNIVERSITY–INDUSTRY COLLABORATION (CUIC)
 1. [Organization Nomination Form](http://cuic.uum.edu.my/images/organization_nomination_form_2.pdf) `(Student)`
 1. [Practicum Request Form](http://cuic.uum.edu.my/images/Industrial_Request_Form.pdf) `(Organization)`
