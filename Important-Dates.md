@@ -25,7 +25,7 @@
 | Briefing 1                        | 14/11/2017 | 
 | Briefing 2                        | 19/12/2017 | 
 | Start of Practicum                | 21/02/2018 | 
-| Submission Report Duty Form before| 08/03/2017 | 
+| Submission Report Duty Form before| 08/03/2018 | 
 | End of Practicum                  | 20/08/2018 | 
 | Final Report Submission (2 Weeks) | 04/09/2018 | 
 | Final Grade Submission (2 Weeks)  | 19/09/2018 | 
