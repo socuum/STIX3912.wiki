@@ -29,7 +29,7 @@
 | End of Practicum                  | 20/08/2018 | 
 | Final Report Submission (2 Weeks) | 04/09/2018 | 
 | ~~Final Grade Submission (2 Weeks)~~|~~19/09/2018~~| 
-| Final Grade Submission (1 Weeks)  | 12/09/2018 | 
+| Final Grade Submission (1 Week)  | 12/09/2018 | 
 
 ### Incomplete Grade (A171) 
 |                                             | Date                    | 
