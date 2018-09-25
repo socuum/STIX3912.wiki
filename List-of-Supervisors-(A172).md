@@ -97,6 +97,16 @@
 |91.|243103|NOOR SUHADA BINTI SAMADI|Abdul Razak bin Rahmat (1477)|
 |92.|243119|NUR AIMI BINTI ABD LATIFF|Abdul Razak bin Rahmat (1477)|
 
+|No.|Matric No.|Name|Supervisor|
+|--:|:--------:|:---|:----------|
+|93.|224933|AHMED MOHAMED FITOURI ELOSTA|Azizi Bin Abas (1442)|
+|94.|227915|AALIA BINTI ANUAR|Dr. Nafishah Bt Othman (602)|
+|95.|228640|MOHAMED HUSSIEN FOUAD IBRAHIM MOHAMED|Cik Fazilah Binti Hibadullah (1925)|
+|96.|231112|MOHAMAD YUSRAN BIN AHMAD KABIR|Noraziah Binti Che Pa (1843)|
+|97.|231113|MUHAMMAD MAHADHIR BIN MAHYUDDIN|Dr. Alawiyah Bt Abd Wahab (1160)|
+|98.|231440|UMAR ABDULSAMAD|Nur Azzah Bt Abu Bakar (1091)|
+|99.|232390|MUHAMAD NAQIYUDDIN BIN MOKHTAR|Mohd. Rushdi Bin Idrus (1921)|
+
 ---
 [Attendance for Practicum Briefing (A172)](https://github.com/socuum/STIX3912/blob/master/A172/A172-AttendanceBriefing.pdf)
 
