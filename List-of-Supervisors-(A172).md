@@ -99,14 +99,15 @@
 
 |No.|Matric No.|Name|Supervisor|
 |--:|:--------:|:---|:----------|
-|93.|224933|AHMED MOHAMED FITOURI ELOSTA|Azizi Bin Abas (1442)|
-|94.|227915|AALIA BINTI ANUAR|Dr. Nafishah Bt Othman (602)|
-|95.|228640|MOHAMED HUSSIEN FOUAD IBRAHIM MOHAMED|Cik Fazilah Binti Hibadullah (1925)|
-|96.|231112|MOHAMAD YUSRAN BIN AHMAD KABIR|Noraziah Binti Che Pa (1843)|
-|97.|231113|MUHAMMAD MAHADHIR BIN MAHYUDDIN|Dr. Alawiyah Bt Abd Wahab (1160)|
-|98.|231163|GAWAS MOHAMMED AHMED ABDULLAH|Dr. Shahrudin Bin Awang Nor (1488)|
-|99.|231440|UMAR ABDULSAMAD|Nur Azzah Bt Abu Bakar (1091)|
-|100.|232390|MUHAMAD NAQIYUDDIN BIN MOKHTAR|Mohd. Rushdi Bin Idrus (1921)|
+|93.|211165|IMAM SHIRAZI MIRZA|Dr. Mohd Khairudin Bin Kasiran (889)|
+|94.|224933|AHMED MOHAMED FITOURI ELOSTA|Azizi Bin Abas (1442)|
+|95.|227915|AALIA BINTI ANUAR|Dr. Nafishah Bt Othman (602)|
+|96.|228640|MOHAMED HUSSIEN FOUAD IBRAHIM MOHAMED|Cik Fazilah Binti Hibadullah (1925)|
+|97.|231112|MOHAMAD YUSRAN BIN AHMAD KABIR|Noraziah Binti Che Pa (1843)|
+|98.|231113|MUHAMMAD MAHADHIR BIN MAHYUDDIN|Dr. Alawiyah Bt Abd Wahab (1160)|
+|99.|231163|GAWAS MOHAMMED AHMED ABDULLAH|Dr. Shahrudin Bin Awang Nor (1488)|
+|100.|231440|UMAR ABDULSAMAD|Nur Azzah Bt Abu Bakar (1091)|
+|101.|232390|MUHAMAD NAQIYUDDIN BIN MOKHTAR|Mohd. Rushdi Bin Idrus (1921)|
 
 ---
 [Attendance for Practicum Briefing (A172)](https://github.com/socuum/STIX3912/blob/master/A172/A172-AttendanceBriefing.pdf)
