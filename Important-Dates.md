@@ -3,8 +3,8 @@
 |                                   | Date       | 
 |:----------------------------------|:----------:|
 | Start of Practicum                | 11/02/2019 | 
-| Submission Report Duty Form before| 24/02/2019 | 
-| Submission Proposal before        | 24/02/2019 | 
+| Submission Report Duty Form       | 24/02/2019 | 
+| Submission Proposal               | 24/02/2019 | 
 | End of Practicum                  | 10/08/2019 | 
 | Final Report Submission (2 Weeks) | 25/08/2019 | 
 | Final Grade Submission (2 Weeks)  | 09/09/2019 | 
