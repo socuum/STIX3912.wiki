@@ -3,6 +3,7 @@
 * [Important Dates](https://github.com/socuum/STIX3912/wiki/Important-Dates)  
 * [Download Forms](https://github.com/socuum/STIX3912/wiki/Download-Forms)  
 ---
+* [Screening](https://github.com/socuum/STIX3912/wiki/Screening)
 * [Placement](https://github.com/socuum/STIX3912/wiki/Placement)
 * [Supervision](https://github.com/socuum/STIX3912/wiki/Supervision)  
 * [Assessment](https://github.com/socuum/STIX3912/wiki/Assessment)  
