@@ -58,3 +58,6 @@
 |  52 | 243313 | WAN NURLIYANA BINTI MEGAT MOHD NASIR    | Cik Fazilah binti Hibadullah              |
 |  53 | 243329 | WAN NURUL AIN BINTI WAN ZULKERNAIN      | Ali Yusny bin Daud                        |
 |  54 | 248219 | NUR SYAFIQAH BINTI AZHAR                | Ali Yusny bin Daud                        |
+
+---
+[Attendance for Practicum Briefing (A181)](https://github.com/socuum/STIX3912/blob/master/A181/A181-AttendanceBriefing.pdf)
