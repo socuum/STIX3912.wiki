@@ -1,5 +1,6 @@
 [Home](https://github.com/socuum/STIX3912/wiki)
 ---
+* [Announcement](https://github.com/socuum/STIX3912/wiki/Announcement-A182)
 * [Important Dates](https://github.com/socuum/STIX3912/wiki/Important-Dates)  
 * [Download Forms](https://github.com/socuum/STIX3912/wiki/Download-Forms)  
 ---
