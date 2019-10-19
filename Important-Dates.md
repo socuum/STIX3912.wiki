@@ -13,7 +13,7 @@
 |                                             | Date                    | 
 |:--------------------------------------------|:-----------------------:|
 | Final Report Submission (Incomplete grade I) | 21/04/2020 - 20/05/2020 | 
-| Final Report Submission (Incomplete grade II)| 21/05/2020 - 20/06/2020 | 
+| Final Report Submission (Incomplete grade II)| 21/05/2020 - 21/06/2020 | 
 ---
 
 
