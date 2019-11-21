@@ -1,3 +1,22 @@
+## PRACTICUM A192
+
+|                                   | Date       | 
+|:----------------------------------|:----------:|
+| Start of Practicum                | 10/02/2020 | 
+| Submission Report Duty Form       | 24/02/2020 | 
+| Submission Proposal               | 24/02/2020 | 
+| End of Practicum                  | 09/08/2020 | 
+| Final Report Submission (2 Weeks) | 23/08/2020 | 
+| Final Grade Submission (2 Weeks)  | 06/09/2020 | 
+
+### Incomplete Grade (A192) 
+|                                             | Date                    | 
+|:--------------------------------------------|:-----------------------:|
+| Final Report Submission (Incomplete grade I) | 24/08/2020 - 24/09/2020 | 
+| Final Report Submission (Incomplete grade II)| 25/09/2020 - 25/10/2020 | 
+---
+
+
 ## PRACTICUM A191
 
 |                                   | Date       | 
