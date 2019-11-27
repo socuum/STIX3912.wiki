@@ -2,9 +2,9 @@
 
 For your information, a practicum briefing session for BIT students (A192) will be held as follows:
 
-* Date: 3rd December 2019 (`Tuesday`)
+* Date: 10 December 2019 (`Tuesday`)
 * Time: 2.00PM
-* Venue: Dewan Seminar CAS
+* Venue: Auditorium CAS
 
 ### Attendance is __COMPULSORY__ 
 
