@@ -31,8 +31,8 @@
 ### Incomplete Grade (A191) 
 |                                             | Date                    | 
 |:--------------------------------------------|:-----------------------:|
-| Final Report Submission (Incomplete grade I) | 21/05/2020 - 20/06/2020 | 
-| Final Report Submission (Incomplete grade II)| 21/06/2020 - 21/07/2020 | 
+| Final Report Submission (Incomplete grade I) | 21/05/2020 - 21/06/2020 | 
+| Final Report Submission (Incomplete grade II)| 22/06/2020 - 21/07/2020 | 
 ---
 
 
