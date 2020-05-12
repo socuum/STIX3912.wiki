@@ -19,7 +19,7 @@
 |13.|250658|SHANTINI A/P THEVENDRAN|Mohd. Rushdi bin Idrus (1921)|
 |14.|237408|GIFHARY SYIDHQA HAMIM|Noor Izzah Bte Yahya (1186)|
 |15.|243799|DINANTIO TRINANDA|Nor Iadah Bt Yusop (522)|
-|16.|243803|Andriyanto Alif Mirza|Dr. Zainab Senan Mahmod Attar Bashi (5781)|
+|16.|243803|ANDRIYANTO ALIF MIRZA|Dr. Zainab Senan Mahmod Attar Bashi (5781)|
 |17.|247226|MOHD ELVIN ADHAM|Fazli Bin Azzali (2027)|
 |18.|250662|NOR SYAMIMI BINTI OTHMAN|Zhamri bin Che Ani (1621)|
 |19.|246015|SITI NOR FATIN BINTI AHMAD|Abdul Razak bin Rahmat (1477)|
@@ -35,12 +35,12 @@
 |29.|245607|SITI NUR FATIHAH BINTI FAUZI|Abdul Razak bin Rahmat (1477)|
 |30.|250626|VICTORIAH A/P DEVADASS|Ts. Wan Hussain bin Wan Ishak (1855)|
 |31.|250667|KISHOK KUMAR A/L SELVARAJA|Rohaya binti Dahari @ Damiri (1751)|
-|32.|244916|MUHAMMAD FAIZ BINZAMRI|Rafidah Bt Abd Razak (844)|
+|32.|244916|MUHAMMAD FAIZ BIN ZAMRI|Rafidah Bt Abd Razak (844)|
 |33.|247886|MOHAMMAD ILHAM BIN YUSOFF|Nurnasran B Puteh (603)|
 |34.|250665|DHARNISHA A/P BHASKARAN|Mohd. Zabidin bin Husin (1766)|
 |35.|247991|SITI NAJIHAH BINTI MOHAMAD FAUZI|Dr. Shafinah Farvin binti Packeer Mohamed (3432)|
 |36.|250663|NURUL ROFLI NASUHA BINTI RAMLI|Dr. Juhaida Binti Abu Bakar (4320)|
-|37.|234892|Murni Amira Binti Zainul Masri|Dr. Yousef Ali Fazea Alnadesh (5607)|
+|37.|234892|MURNI AMIRAH BINTI ZAINUL MASRI|Dr. Yousef Ali Fazea Alnadesh (5607)|
 |38.|243809|GHIFARI AHMAD ZAKI|Dr. Mustafa Ali Abuzaraida (5692)|
 |39.|244139|MUHAMAD ADHAM BIN AZMAN|Mohd. Rushdi bin Idrus (1921)|
 |40.|245480|NUR AINI SYAMIMI BINTI MD ROZILAN|Prof. Madya Dr. Fauziah Bt Baharom (923)|
@@ -48,7 +48,7 @@
 |42.|256629|NUR AMALINA BINTI ABDULLAH TAHIR|Ts. Ali Yusny bin Daud (1779)|
 |43.|250659|RAMANA A/P KALIDASS|Aniza binti Mohamed Din (1459)|
 |44.|246046|AHMAD FAISAL BIN FAUZI|Norida Bt Muhd Darus (854)|
-|45.|250599|Nurshahifah binti Yahya|Prof. Madya Dr. Fauziah Bt Baharom (923)|
+|45.|250599|NURSHAHIFAH BINTI YAHYA|Prof. Madya Dr. Fauziah Bt Baharom (923)|
 |46.|250618|NORFATEHA BINTI MOHAMMAD|Dr. Noradila binti Nordin (5605)|
 |47.|250622|MUHAMMAD AMIRUL ASYRAF BIN BURHAN|Dr. Fathey Mohammed Abdualrakeb Mohammed (5757)|
 |48.|243835|KIRANA RAIHAN WIDIA|Rohaya binti Dahari @ Damiri (1751)|
