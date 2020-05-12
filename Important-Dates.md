@@ -25,14 +25,14 @@
 | Submission Report Duty Form       | 20/10/2019 | 
 | Submission Proposal               | 20/10/2019 | 
 | End of Practicum                  | 06/04/2020 | 
-| Final Report Submission (2 Weeks) | 20/05/2020 | NEW DATE!!
-| Final Grade Submission (2 Weeks)  | 04/06/2020 | NEW DATE!!
+| Final Report Submission (2 Weeks) | 20/05/2020 |
+| Final Grade Submission (2 Weeks)  | 04/06/2020 |
 
 ### Incomplete Grade (A191) 
 |                                             | Date                    | 
 |:--------------------------------------------|:-----------------------:|
-| Final Report Submission (Incomplete grade I) | 21/04/2020 - 20/05/2020 | 
-| Final Report Submission (Incomplete grade II)| 21/05/2020 - 21/06/2020 | 
+| Final Report Submission (Incomplete grade I) | 21/05/2020 - 20/06/2020 | 
+| Final Report Submission (Incomplete grade II)| 21/06/2020 - 21/07/2020 | 
 ---
 
 
