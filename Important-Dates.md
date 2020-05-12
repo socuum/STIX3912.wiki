@@ -45,8 +45,8 @@
 | Submission Proposal               | 20/10/2019 | 
 | End of Practicum                  | 06/04/2020 |
 | ~~Final Grade Submission (2 Weeks)~~|~~20/04/2020~~|  
-| Final Report Submission (1 month 2 Weeks) | 20/05/2020 |
-| Final Grade Submission (1 month 2 Weeks)  | 04/06/2020 |
+| Final Report Submission (1 month 2 Weeks due to MCO) | 20/05/2020 |
+| Final Grade Submission (1 month 2 Weeks due to MCO)  | 04/06/2020 |
 
 ### Incomplete Grade (A191) 
 |                                             | Date                    | 
