@@ -24,7 +24,7 @@
 | Start of Practicum                | 10/02/2020 | 
 | Submission Report Duty Form       | 24/02/2020 | 
 | Submission Proposal               | 24/02/2020 | 
-| End of Practicum                  | 09/08/2020 | 
+| End of Practicum                  | 10/08/2020 | 
 | Final Report Submission (2 Weeks) | 23/08/2020 | 
 | Final Grade Submission (2 Weeks)  | 06/09/2020 | 
 
