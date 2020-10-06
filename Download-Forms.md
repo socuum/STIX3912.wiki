@@ -7,7 +7,9 @@
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 
 ---
-## CUIC UUM
+## CENTRE FOR UNIVERSITY–INDUSTRY COLLABORATION (CUIC)
+1. [Organization Nomination Form](http://cuic.uum.edu.my/images/organization_nomination_form_2.pdf) `(Student)`
+1. [Practicum Request Form](http://cuic.uum.edu.my/images/Industrial_Request_Form.pdf) `(Organization)`
 1. [Practicum Guide Book 2018](https://github.com/socuum/STIX3912/blob/master/Guidelines/BukuPanduanPraktikum2018.pdf) (`In Bahasa Malaysia`)
 1. [I-Form (Declaration By Student Trainee)](http://cuic.uum.edu.my/images/I-FORM-English-Version.pdf)
 1. [Report Duty Form](http://cuic.uum.edu.my/images/1.0_Report-Duty-Form-CUIC-_20200121.pdf)
@@ -21,7 +23,3 @@
 ###### Reference:
 http://cuic.uum.edu.my/index.php/muat-turun
 
----
-## CENTRE FOR UNIVERSITY–INDUSTRY COLLABORATION (CUIC)
-1. [Organization Nomination Form](http://cuic.uum.edu.my/images/organization_nomination_form_2.pdf) `(Student)`
-1. [Practicum Request Form](http://cuic.uum.edu.my/images/Industrial_Request_Form.pdf) `(Organization)`
