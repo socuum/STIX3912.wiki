@@ -16,8 +16,7 @@
 1. [Letter for Incomplete Status (Contoh Surat TL) ](http://cuic.uum.edu.my/images/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
 
 #### ATTENDANCE FORM
-1. [Attendance Form (A201)](http://cuic.uum.edu.my/images/Attendance_Form.pdf)
-1. [Attendance Form (A192)](https://github.com/socuum/STIX3912/raw/master/A192/FORM_ATTENDANCE_TIMETABLE_A192_SESSION_FEBRUARY_2020.xlsx)
+[Attendance Form (A201)](http://cuic.uum.edu.my/images/Attendance_Form.pdf)
 
 
 ###### Reference:
