@@ -7,11 +7,11 @@
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 
 ---
-## PPA UUM CAS
+## CUIC UUM
 1. [Practicum Guide Book 2018](https://github.com/socuum/STIX3912/blob/master/Guidelines/BukuPanduanPraktikum2018.pdf) (`In Bahasa Malaysia`)
 1. [I-Form (Declaration By Student Trainee)](http://cuic.uum.edu.my/images/I-FORM-English-Version.pdf)
 1. [Report Duty Form](http://cuic.uum.edu.my/images/1.0_Report-Duty-Form-CUIC-_20200121.pdf)
-1. [Practicum Log Book ](https://github.com/socuum/STIX3912/blob/master/A201/Practicum_Log_Book.pdf)
+1. [Practicum Log Book ](https://github.com/socuum/STIX3912/raw/master/A201/Practicum_Log_Book.pdf)
 1. [Letter for Incomplete Status (Contoh Surat TL) ](http://cuic.uum.edu.my/images/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
 
 #### ATTENDANCE FORM
