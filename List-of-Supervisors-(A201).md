@@ -141,3 +141,4 @@ A201 PRACTICUM
 |135.|259501|PHUAH MEI QI|Dr. Zhamri bin Che Ani (1621)|
 	
 ---
+[Attendance for Practicum Briefing (A201)](https://github.com/socuum/STIX3912/blob/master/A201/A201-AttendanceBriefing.pdf)
