@@ -4,31 +4,15 @@
 Prof. Dr. Huda Hj. Ibrahim
 
 ### Coordinator
-Dr. Azizi Abas  
-Email: `azizia@uum.edu.my`
+Abdul Razak Rahmat
+Email: `arazak@uum.edu.my`
 
 ### Practicum Committee
-Dr. Juhaida Abu Bakar  
+Dr. Azizi Abas    
+Dr. Baharudin Osman  
+Dr. Zhamri Che Ani  
 Norida Muhd Darus  
 Musyrifah Mahmod  
-Abdul Razak Rahmat  
-Baharudin Osman  
-Zhamri Che Ani  
+Dr. Juhaida Abu Bakar  
 
 ---
-## PPA UUM CAS
-
-### Dean
-Dr. Massudi bin Mahmuddin  
-Email: `ady@uum.edu.my`  
-
-### Coordinator
-Dr. Rajwani bt. Md. Zain  
-Email: `rajwani@uum.edu.my`  
-Phone: 04-928-5309  
-
-Pn. Siti Patimah Binti Abd Rahman  
-Email: `patimah@uum.edu.my`  
-Phone: 04-928-5308  
-
-Fax: 04-928-5310  
