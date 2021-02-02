@@ -1,3 +1,21 @@
+## PRACTICUM A202
+
+|                                   | Date       | 
+|:----------------------------------|:----------:|
+| Start of Practicum                | 15/03/2021 | 
+| Submission Report Duty Form       | 29/03/2021 | 
+| Submission Proposal               | 29/03/2021 | 
+| End of Practicum                  | 13/09/2021 | 
+| Final Report Submission (2 Weeks) | 27/09/2021 | 
+| Final Grade Submission (2 Weeks)  | 11/10/2021 | 
+
+### Incomplete Grade (A201) 
+|                                             | Date                    | 
+|:--------------------------------------------|:-----------------------:|
+| Final Report Submission (Incomplete grade I) | 28/09/2021 - 25/10/2021 | 
+| Final Report Submission (Incomplete grade II)| 26/10/2021 - 23/11/2021 | 
+---
+
 ## PRACTICUM A201
 
 |                                   | Date       | 
