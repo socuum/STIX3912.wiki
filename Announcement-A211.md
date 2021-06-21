@@ -1,11 +1,14 @@
-# PRACTICUM BRIEFING (A192)
+# PRACTICUM BRIEFING (A211)
 
-For your information, a practicum briefing session for BIT students (A192) will be held as follows:
+A practicum briefing session for A211 session will be held through Webex as follows:
 
-* Date: 10 December 2019 (`Tuesday`)
-* Time: 2.00PM
-* Venue: Auditorium CAS
+* Date: 22 JUNE 2021 (`Tuesday`)
+* Time: 9:00 AM
+* Meeting number : 158 683 7068
+* Password : a211
+* Agenda : 1) Practicuum Guidelines 
+           2) Practicuum Project, Report Writing and Presentation Guideline
 
-### Attendance is __COMPULSORY__ 
+### Attendance is COMPULSORY for all A211 SOC practicuum students ###
 
 Thank You.
