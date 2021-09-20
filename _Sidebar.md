@@ -27,7 +27,7 @@ List of Visiting Supervisors:
 ---
 Practicum Briefing:
 * [Agenda](https://github.com/socuum/STIX3912/wiki/Practicum-Briefing)
-* [A211-Attendance 1 & 2](https://github.com/socuum/STIX3912/raw/master/A211/PRACTICUUM_BRIEFING_ATT_A211.pdf)
+* [A211-Attendance](https://github.com/socuum/STIX3912/raw/master/A211/PRACTICUUM_BRIEFING_ATT_A211.pdf)
 * [A202-Attendance 1 & 2](https://github.com/socuum/STIX3912/raw/master/A201/A201-AttendanceBriefing.pdf)
 * [A201-Attendance 1 & 2](https://github.com/socuum/STIX3912/raw/master/A201/A201-AttendanceBriefing.pdf)
 * [A192-Attendance 1 & 2](https://github.com/socuum/STIX3912/blob/master/A192/A192-AttendanceBriefing.pdf)
