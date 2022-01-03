@@ -7,7 +7,7 @@
 | Submission Proposal               | 27/09/2021 | 
 | End of Practicum                  | 14/03/2022 | 
 | Final Report Submission (2 Weeks) | 28/03/2022 | 
-| Final Grade Submission (2 Weeks)  | 11/03/2022 | 
+| Final Grade Submission (2 Weeks)  | 11/04/2022 | 
 
 ### Incomplete Grade (A211) 
 |                                             | Date                    | 
