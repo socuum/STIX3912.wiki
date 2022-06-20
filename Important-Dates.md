@@ -1,3 +1,21 @@
+## PRACTICUM A221
+
+|                                   | Date       | 
+|:----------------------------------|:----------:|
+| Start of Practicum                | 17/10/2022 | 
+| Submission Report Duty Form       | 31/10/2022 | 
+| Submission Proposal               | 31/10/2022 | 
+| End of Practicum                  | 13/04/2023 | 
+| Final Report Submission (2 Weeks) | 27/04/2023 | 
+| Final Grade Submission (2 Weeks)  | 11/05/2023 | 
+
+### Incomplete Grade (A211) 
+|                                             | Date                    | 
+|:--------------------------------------------|:-----------------------:|
+| Final Report Submission (Incomplete grade I) | 28/04/2023 - 25/05/2023 | 
+| Final Report Submission (Incomplete grade II)| 26/05/2023 - 22/06/2023 | 
+---
+
 ## PRACTICUM A212
 
 |                                   | Date       | 
