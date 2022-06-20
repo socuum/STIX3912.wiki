@@ -9,7 +9,7 @@
 | Final Report Submission (2 Weeks) | 27/04/2023 | 
 | Final Grade Submission (2 Weeks)  | 11/05/2023 | 
 
-### Incomplete Grade (A211) 
+### Incomplete Grade (A221) 
 |                                             | Date                    | 
 |:--------------------------------------------|:-----------------------:|
 | Final Report Submission (Incomplete grade I) | 28/04/2023 - 25/05/2023 | 
@@ -27,7 +27,7 @@
 | Final Report Submission (2 Weeks) | 22/09/2022 | 
 | Final Grade Submission (2 Weeks)  | 06/10/2022 | 
 
-### Incomplete Grade (A211) 
+### Incomplete Grade (A212) 
 |                                             | Date                    | 
 |:--------------------------------------------|:-----------------------:|
 | Final Report Submission (Incomplete grade I) | 23/09/2022 - 20/10/2022 | 
