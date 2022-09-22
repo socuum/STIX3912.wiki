@@ -12,8 +12,8 @@
 1. [I-Form (Declaration By Student Trainee)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/I-FORM.pdf)
 1. [Report Duty Form](https://github.com/socuum/STIX3912/blob/master/FORM_2022/REPORT_DUTY_FORM.pdf)
 1. [Practicum Log Book ](https://github.com/socuum/STIX3912/raw/master/A211/PRACTICUM_LOGBOOK_EDITED_SEPT_2021.pdf)
-1. [Incomplete Grade Application Guide ](http://cuic.uum.edu.my/images/Incomplete_Grade_Application_Guide.pdf)
-1. [Letter for Incomplete Status (Contoh Surat TL) ](http://cuic.uum.edu.my/images/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
+1. [Incomplete Grade Application Guide ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_GUIDE)
+1. [Letter for Incomplete Status (Contoh Surat TL) ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM)
 
 #### ATTENDANCE FORM
 [Attendance Form (A201)](http://cuic.uum.edu.my/images/Attendance_Form.pdf)
