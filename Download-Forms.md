@@ -8,7 +8,7 @@
 
 ---
 ## CENTRE FOR UNIVERSITY–INDUSTRY COLLABORATION (CUIC)
-1. [Practicum Guideline For Employer](https://github.com/socuum/STIX3912/blob/master/Guidelines/PRACTICUM GUIDELINES FOR EMPLOYER.pdf)
+1. [Practicum Guideline For Employer](https://github.com/socuum/STIX3912/blob/master/Guidelines/PRACTICUM_GUIDELINES_FOR_EMPLOYER.pdf)
 1. [I-Form (Declaration By Student Trainee)](http://cuic.uum.edu.my/images/I-FORM-English-Version.pdf)
 1. [Report Duty Form](http://cuic.uum.edu.my/images/1.0_Report-Duty-Form-CUIC-_20200121.pdf)
 1. [Practicum Log Book ](https://github.com/socuum/STIX3912/raw/master/A211/PRACTICUM_LOGBOOK_EDITED_SEPT_2021.pdf)
