@@ -7,18 +7,18 @@
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 
 ---
-## CENTRE FOR UNIVERSITY–INDUSTRY COLLABORATION (CUIC)
+## ACADEMIC AFFAIRS DEPARTMENT (HEA)
 1. [Practicum Guideline For Employer](https://github.com/socuum/STIX3912/blob/master/Guidelines/PRACTICUM_GUIDELINES_FOR_EMPLOYER.pdf)
 1. [I-Form (Declaration By Student Trainee)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/I-FORM.pdf)
 1. [Report Duty Form](https://github.com/socuum/STIX3912/blob/master/FORM_2022/REPORT_DUTY_FORM.pdf)
 1. [Practicum Log Book ](https://github.com/socuum/STIX3912/blob/master/PRACTICUM_LOGBOOK/PRACTICUM_LOGBOOK.pdf)
-1. [Incomplete Grade Application Guide ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_GUIDE)
-1. [Letter for Incomplete Status (Contoh Surat TL) ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM)
+1. [Incomplete Grade Application Guide ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_GUIDE.pdf)
+1. [Letter for Incomplete Status (Contoh Surat TL) ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
 
 #### ATTENDANCE FORM
-[Attendance Form (A201)](http://cuic.uum.edu.my/images/Attendance_Form.pdf)
+[Attendance Form (A201)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/ATTAENDANCE_FORM.pdf)
 
 
 ###### Reference:
-http://cuic.uum.edu.my/index.php/muat-turun
+http://hea.uum.edu.my/practicum
 
