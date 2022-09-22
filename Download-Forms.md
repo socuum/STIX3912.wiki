@@ -11,7 +11,7 @@
 1. [Practicum Guideline For Employer](https://github.com/socuum/STIX3912/blob/master/Guidelines/PRACTICUM_GUIDELINES_FOR_EMPLOYER.pdf)
 1. [I-Form (Declaration By Student Trainee)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/I-FORM.pdf)
 1. [Report Duty Form](https://github.com/socuum/STIX3912/blob/master/FORM_2022/REPORT_DUTY_FORM.pdf)
-1. [Practicum Log Book ](https://github.com/socuum/STIX3912/raw/master/A211/PRACTICUM_LOGBOOK_EDITED_SEPT_2021.pdf)
+1. [Practicum Log Book ](https://github.com/socuum/STIX3912/blob/master/PRACTICUM_LOGBOOK/PRACTICUM_LOGBOOK.pdf)
 1. [Incomplete Grade Application Guide ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_GUIDE)
 1. [Letter for Incomplete Status (Contoh Surat TL) ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM)
 
