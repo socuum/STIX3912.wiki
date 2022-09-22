@@ -16,7 +16,7 @@
 1. [Letter for Incomplete Status (Contoh Surat TL) ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
 
 #### ATTENDANCE FORM
-[Attendance Form (A201)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/ATTAENDANCE_FORM.pdf)
+[Attendance Form](https://github.com/socuum/STIX3912/blob/master/FORM_2022/ATTENDANCE_FORM.pdf)
 
 
 ###### Reference:
