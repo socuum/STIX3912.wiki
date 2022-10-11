@@ -6,7 +6,7 @@
 1. [Practicum Checklist (PRAK03)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK03-StudentChecklist.pdf)
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 1. [Online Logbook Declaration Form (PRAK05)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/PRAK05.pdf)
-1. Online Logbook - NOTE: PLEASE DISCUSS WITH YOUR UUM'S REPORT SUPERVISOR
+1. Online Logbook - **NOTE:** PLEASE REFER TO THE STUDENT'S PRACTICUM INFORMATION SHEET & DISCUSS IT WITH YOUR UUM'S REPORT SUPERVISOR
 1. [Practicum Information Sheet (Student)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/Practicum_Information_Sheet_Student.pdf)
 
 ---
