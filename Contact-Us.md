@@ -1,18 +1,17 @@
 ## SCHOOL OF COMPUTING (SOC)
 
 ### Dean
-Prof. Dr. Huda Hj. Ibrahim
+Prof. Ts. Dr. Azham Bin Hussain
 
 ### Coordinator
-Abdul Razak Rahmat
-Email: `arazak@uum.edu.my`
+Prof. Madya. Ts. Dr. Maslinda Mohd Nadzir
+Email: [maslinda@uum.edu.my](mailto:maslinda@uum.edu.my)
 
 ### Practicum Committee
+Dr. Fazli Azzali
+Dr. Mohd. Nizam Omar
+Cik Fazilah binti Hibadullah  
 Norida Muhd Darus  
-Musyrifah Mahmod  
-Dr. Juhaida Abu Bakar  
-Dr. Baharudin Osman  
-Dr. Azizi Abas    
-Dr. Zhamri Che Ani  
-
+Mohd. Zabidin Husin
+Sharmila binti Mat Yusof
 ---
