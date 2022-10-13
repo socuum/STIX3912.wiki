@@ -2,7 +2,7 @@
 ---
 * [Announcement](https://github.com/socuum/STIX3912/wiki/Announcement-A192)
 * [Important Dates](https://github.com/socuum/STIX3912/wiki/Important-Dates)  
-* [Download Forms](https://github.com/socuum/STIX3912/wiki/Download-Forms)  
+* [Practicum Guideline and Forms](https://github.com/socuum/STIX3912/wiki/Download-Forms)  
 ---
 * [Screening](https://github.com/socuum/STIX3912/wiki/Screening)
 * [Placement](https://github.com/socuum/STIX3912/wiki/Placement)
