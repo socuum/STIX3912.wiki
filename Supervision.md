@@ -28,7 +28,7 @@
   - Receive `PRAK01 Form` from organization
 
 * After practicum ended:
-  - Collect presentation marks from visiting lecturer
+  - Collect presentation marks from visiting lecturer (PRAK02)
   - Final report assessment
   - Online logbook declaration form (PRAK05) & attendance
 
