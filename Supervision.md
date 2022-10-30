@@ -30,7 +30,7 @@
 * After practicum ended:
   - Collect presentation marks from visiting lecturer
   - Final report assessment
-  - Log book & attendance
+  - Online logbook declaration form (PRAK05) & attendance
 
 * Grade transmission:
   - Grade moderation is __A MUST__
