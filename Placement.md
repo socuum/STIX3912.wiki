@@ -1,6 +1,6 @@
 ## Placement
 
-* Handled by CUIC
+* Handled by HEA
   - Work closely with SOC
 
 * Zones for SOC:
