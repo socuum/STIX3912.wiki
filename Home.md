@@ -2,7 +2,7 @@
 
 ### INTRODUCTION
 <p align="justify">
-Practicum (also known as Industrial Training) is one of compulsory conditions for all students of School of Computing, College of Arts and Sciences (CAS) to fulfil the requirement for Bachelor of IT with Honors (BIT (Hons)) or Bachelor of Science with Honours (Information Technology) [B.Sc. (Hons) (Information Technology)]. Practicum code is <strong>STIX 3912</strong>.
+Practicum (also known as Industrial Training) is one of compulsory conditions for all students of School of Computing, College of Arts and Sciences (CAS) to fulfil the requirement for Bachelor of Science with Honors (Information Technology) [BSC.(IT)] or Bachelor of Computer Science with Honours [B.COMP.SC.(HONS.)]. Practicum code is <strong>STIX 3912</strong>.
 </p>
 
 The purposes of Practicum are to:
