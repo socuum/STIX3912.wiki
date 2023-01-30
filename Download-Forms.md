@@ -1,8 +1,8 @@
 ## SCHOOL OF COMPUTING
 1. [Syllabus](https://github.com/socuum/STIX3912/blob/master/Syllabus/STIX3912%20Syllabus-StudentVersion.pdf)
 1. [Practicum Guidelines - Proposal and Final Report](https://github.com/socuum/STIX3912/blob/master/Guidelines/PracticumGuidelines2017.pdf)
-1. [Organization Evaluation Form (PRAK01-OBE)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/PRAK01-OBE.pdf)
-1. [Lecturer Evaluation Form (PRAK02-OBE)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/PRAK02-OBE.pdf)
+1. [Organization Evaluation Form (PRAK01)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/PRAK01-OBE.pdf)
+1. [Lecturer Evaluation Form (PRAK02)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/PRAK02-OBE.pdf)
 1. [Practicum Checklist (PRAK03)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK03-StudentChecklist.pdf)
 1. [Grade Moderation Form (PRAK04)](https://github.com/socuum/STIX3912/blob/master/Forms/PRAK04%20Practicum%20GradeModerationForm.docx)
 1. [Online Logbook Declaration Form (PRAK05)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/PRAK05.pdf)
