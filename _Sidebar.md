@@ -25,7 +25,7 @@ List of Supervisors:
 
 ---
 List of Visiting Supervisors:  
-* [A221-Visiting Supervisors](https://github.com/socuum/STIX3912/wiki/List-of-Visiting-Supervisors-(A171))
+* [A221-Visiting Supervisors](https://github.com/socuum/STIX3912/blob/master/A221/List-of-Visiting-Supervisors-(A171))
 * [A171-Visiting Supervisors](https://github.com/socuum/STIX3912/wiki/List-of-Visiting-Supervisors-(A171))
 
 ---
