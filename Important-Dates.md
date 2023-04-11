@@ -1,20 +1,3 @@
-## PRACTICUM A231 (Coming Soon)
-
-|                                   | Date       | 
-|:----------------------------------|:----------:|
-| Start of Practicum                | 00/00/2023 | 
-| Submission Report Duty Form       | 00/00/2023 | 
-| Submission Proposal               | 00/00/2023 | 
-| End of Practicum                  | 00/00/2023 | 
-| Final Report Submission (2 Weeks) | 00/00/2023 | 
-| Final Grade Submission (2 Weeks)  | 00/00/2023 | 
-
-### Incomplete Grade (A231) 
-|                                             | Date                    | 
-|:--------------------------------------------|:-----------------------:|
-| Final Report Submission (Incomplete grade I) | 00/00/2023 - 00/00/2023 | 
-| Final Report Submission (Incomplete grade II)| 00/00/2023 - 00/00/2023 | 
----
 
 ## PRACTICUM A222
 
