@@ -1,4 +1,4 @@
-## PRACTICUM A231
+## PRACTICUM A231 (Coming Soon)
 
 |                                   | Date       | 
 |:----------------------------------|:----------:|
@@ -25,7 +25,7 @@
 | Submission Proposal               | 16/04/2023 | 
 | End of Practicum                  | 04/10/2023 | 
 | Final Report Submission (2 Weeks) | 18/10/2023 | 
-| Final Grade Submission (2 Weeks)  | 03/05/2023 | 
+| Final Grade Submission (2 Weeks)  | 03/11/2023 | * new update
 
 ### Incomplete Grade (A222) 
 |                                             | Date                    | 
