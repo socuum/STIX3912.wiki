@@ -12,7 +12,6 @@
 
 ---
 List of Supervisors:  
-* [A231-Supervisors](https://github.com/socuum/STIX3912/wiki/List-of-Supervisors-(A231))
 * [A222-Supervisors](https://github.com/socuum/STIX3912/wiki/List-of-Supervisors-(A222))
 * [A221-Supervisors](https://github.com/socuum/STIX3912/wiki/List-of-Supervisors-(A221))
 * [A212-Supervisors](https://github.com/socuum/STIX3912/wiki/List-of-Supervisors-(A212))
