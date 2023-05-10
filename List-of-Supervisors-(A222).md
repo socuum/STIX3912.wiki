@@ -45,7 +45,7 @@ A222 PRACTICUM
 39 | 275649 | GEEVITHA A/P BATUMALAI | Dr. Wan Aida Nadia Binti Wan Abdullah
 40 | 275650 | BALQIS NAJIHAH BINTI HARUN | Dr. Wan Aida Nadia Binti Wan Abdullah
 41 | 275673 | NUR IZZATI SHAZALINA BINTI ZULKIPLE | Dr. Wan Aida Nadia Binti Wan Abdullah
-42 | 258409 | GEESOOD MOHAMED ABDIRAHMAAN | Prof. Dr. Osman B Ghazali
+42 | 258409 | GEESOOD MOHAMED ABDIRAHMAAN | Prof. Madya Ts. Dr. Maslinda binti Mohd Nadzir
 43 | 260903 | FADILLAH TEGUH RIZKA | Prof. Madya Dr. Massudi bin Mahmuddin
 44 | 269785 | KU NORAZRA NABILAH BINTI KU ZAMRI | Prof. Madya Dr. Massudi bin Mahmuddin
 45 | 252102 | Septriansyah Ichsan | Prof. Madya Nor Iadah   Bt Yusop
