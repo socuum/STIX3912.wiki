@@ -15,7 +15,7 @@
 1. [I-Form (Declaration By Student Trainee)](https://github.com/socuum/STIX3912/blob/master/FORM_2022/I-FORM.pdf)
 1. [Report Duty Form](https://github.com/socuum/STIX3912/blob/master/FORM_2022/REPORT_DUTY_FORM.pdf)
 1. [Incomplete Grade Application Guide ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_GUIDE.pdf)
-1. [Letter for Incomplete Status (Contoh Surat TL) ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
+1. [Incomplete Grade Application Form ](https://github.com/socuum/STIX3912/blob/master/FORM_2022/INCOMPLETE_GRADE_APPLICATION_FORM.pdf)
 
 #### ATTENDANCE FORM
 [Attendance Form](https://github.com/socuum/STIX3912/blob/master/FORM_2022/ATTENDANCE_FORM.pdf)
