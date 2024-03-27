@@ -32,6 +32,8 @@ List of Visiting Supervisors:
 ---
 Practicum Briefing:
 * [Agenda](https://github.com/socuum/STIX3912/wiki/Practicum-Briefing)
+* [A232 - Attendance 1](https://github.com/socuum/STIX3912/blob/master/A232%20SESI%20%5B1%5D%20Sesi%20Perkongsian%20Industri%20%26%20Taklimat%20Praktikum%20-%20pelajar.pdf)
+* [A232 - Attendance 2](https://github.com/socuum/STIX3912/blob/master/A232%20SESI%20%5B2%5D%20Sesi%20Perkongsian%20Industri%20%26%20Taklimat%20Praktikum%20-%20pelajar.pdf)
 * [A231 - Attendance 1](https://github.com/socuum/STIX3912/blob/master/TAKLIMAT%20PRAKTIKUM%20SOC%202023_SESI%201.pdf)
 * [A231 - Attendance 2](https://github.com/socuum/STIX3912/blob/master/TAKLIMAT%20PRAKTIKUM%20SOC%202023_SESI%202.pdf)
 * [A221 & A222 - Attendance 2](https://github.com/socuum/STIX3912/wiki/A221-&-A222---Attendance-2-(Final-Report-Session))
