@@ -1,4 +1,4 @@
-## PRACTICUM A231
+## PRACTICUM A232
 
 |                                   | Date       | 
 |:----------------------------------|:----------:|
@@ -9,7 +9,7 @@
 | Final Report Submission (2 Weeks) | 15/10/2024 | 
 | Final Grade Submission (2 Weeks)  | 29/10/2024 |
 
-### Incomplete Grade (A231) 
+### Incomplete Grade (A232) 
 |                                             | Date                    | 
 |:--------------------------------------------|:-----------------------:|
 | Final Report Submission (Incomplete grade I) | 16/10/2024 - 30/10/2024 | 
